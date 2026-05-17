@@ -1,0 +1,276 @@
+@use "../utils/variables";
+.btn-buy-now {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-eleven);
+  text-transform: uppercase;
+  padding: 20px 40px;
+  background-color: var(--color-one);
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background-color: transparent;
+      border: 1px solid var(--color-one);
+      color: var(--color-one);
+    }
+  }
+  &:active {
+    transform: scale(0.97);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--color-one);
+    outline-offset: 3px;
+  }
+}
+
+.btn-show-more {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  color: var(--color-one);
+  font-weight: 600;
+  padding: 10px 70px;
+  border: 1px solid var(--color-one);
+  background-color: transparent;
+  transition: all 0.3s ease;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      color: var(--color-eleven);
+      background-color: var(--color-one);
+    }
+  }
+  &:active {
+    transform: scale(0.97);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--color-one);
+    outline-offset: 3px;
+  }
+}
+
+.btn-explore-more {
+  color: var(--color-eleven);
+  font-weight: 600;
+  padding: 15px 30px;
+  background-color: var(--color-one);
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      color: var(--color-one);
+      border: 1px solid var(--color-one);
+      background-color: transparent;
+    }
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--color-one);
+    outline-offset: 3px;
+  }
+}
+
+.btn-subscribe {
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-bottom: 1px solid var(--color-three);
+  color: var(--color-three);
+  background-color: transparent;
+  padding-bottom: 4px;
+  cursor: pointer;
+  transition:
+    opacity 0.3s ease,
+    transform 150ms ease,
+    color 150ms ease;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+  &:focus-visible {
+    opacity: 0.7;
+  }
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.btn-enter {
+  display: block;
+  font-size: 16px;
+  font-weight: 400;
+  width: 100%;
+  padding: 10px 30px;
+  margin: 0 auto;
+  background-color: var(--color-one);
+  border: 1px solid var(--color-one);
+  cursor: pointer;
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      border: 1px solid var(--color-one);
+      background-color: transparent;
+    }
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-one);
+    outline-offset: 3px;
+  }
+}
+
+.btn-user {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  line-height: 0;
+  width: 20px;
+  height: 20px;
+  color: var(--color-three);
+  transition:
+    background-color 0.3s ease,
+    transform 150ms ease;
+  cursor: pointer;
+
+  &--delete {
+    display: none;
+
+    @media screen and (min-width: variables.$bp-tablet) {
+      display: block;
+      width: 35px;
+      height: 35px;
+    }
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background-color: var(--color-one);
+    }
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+
+
+
+.btn-close {
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid black;
+  background-color: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  @media screen and (min-width: variables.$bp-mobile) {
+    width: 36px;
+    height: 36px;
+  }
+
+  &:active {
+    transform: scale(0.97);
+    background-color: var(--color-one);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-one);
+    outline-offset: 3px;
+  }
+}
+
+
+
+.btn-search {
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-three);
+  transition:
+    background-color 0.3s ease,
+    transform 150ms ease;
+
+  @media screen and (min-width: variables.$bp-tablet) {
+    width: 35px;
+    height: 35px;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background-color: var(--color-one);
+    }
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+// .btn-search {
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   padding: 0;
+//   border: none;
+//   background-color: transparent;
+//   line-height: 0;
+//   width: 20px;
+//   height: 20px;
+//   color: var(--color-three);
+//   transition:
+//     background-color 0.3s ease,
+//     transform 150ms ease;
+//   cursor: pointer;
+
+//   &--delete {
+//     display: none;
+
+//     @media screen and (min-width: variables.$bp-tablet) {
+//       display: block;
+//       width: 35px;
+//       height: 35px;
+//     }
+//   }
+
+//   @media (hover: hover) and (pointer: fine) {
+//     &:hover {
+//       background-color: var(--color-one);
+//     }
+//   }
+
+//   &:active {
+//     transform: scale(0.97);
+//   }
+// }

@@ -1,0 +1,49 @@
+@use "../utils/variables";
+.mobile-section {
+  display: block;
+  padding: 0;
+  @media screen and (min-width: variables.$bp-desktop) {
+    display: none;
+  }
+
+  &__container {
+    padding: 0;
+  }
+
+  &__mobile-box {
+    width: 100%;
+    height: 100%;
+  }
+  &__list {
+    margin-bottom: 32px;
+  }
+
+  &__img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  &__pagination {
+    .swiper-pagination-bullet {
+      width: 5px;
+      height: 5px;
+      background-color: var(--color-one);
+      opacity: 1;
+    }
+
+    .swiper-pagination-bullet-active {
+      background-color: var(--color-two);
+    }
+  }
+
+  &__btn-next,
+  &__btn-prev {
+    --swiper-navigation-color: var(--color-two);
+    --swiper-navigation-size: 20px;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  }
+}

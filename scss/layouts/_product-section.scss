@@ -1,0 +1,46 @@
+@use "../utils/variables";
+.product-section {
+  padding-top: 20px;
+    @media screen and (min-width: variables.$bp-desktop) {
+  padding-top: 100px;
+    }
+
+
+  &__title {
+    margin-bottom: 0;
+
+    @media screen and (min-width: variables.$bp-tablet) {
+    margin-bottom: 10px;
+    }
+  }
+
+  &__container {
+    overflow: hidden;
+    padding-bottom: 20px;
+  }
+
+  &__list {
+    padding: 20px 0;
+    align-items: stretch;
+  }
+
+  &__item {
+    height: auto;
+    width: auto;
+    display: flex;
+  }
+
+  &__link {
+    width: 100%;
+    display: flex;
+  }
+
+  &__btn {
+    margin-top: 20px;
+  }
+
+  .swiper-scrollbar-drag {
+    background: var(--color-one);
+    border-radius: 10px;
+  }
+}

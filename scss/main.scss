@@ -1,0 +1,29 @@
+@use'./utils/variables';
+@use "./utils/fonts";
+@use "./utils/utils";
+@use "./utils/texts";
+@use "./base";
+
+
+@use "./layouts/section";
+@use "./layouts/container";
+@use "./layouts/header";
+@use "./layouts/mobile-menu";
+@use "./layouts/footer";
+
+
+@use "./components/modal-user";
+@use "./components/modal-search";
+@use "./components/links";
+@use "./components/buttons";
+@use "./components/range-card";
+@use "./components/product-card";
+@use "./components/subscribe-input";
+
+
+@use "./layouts/hero-section";
+@use "./layouts/mobile-section";
+@use "./layouts/range-section";
+@use "./layouts/product-section";
+@use "./layouts/inspiration-section";
+@use "./layouts/furniture-section";

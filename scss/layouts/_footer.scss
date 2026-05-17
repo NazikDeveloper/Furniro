@@ -1,0 +1,140 @@
+@use "../utils/variables";
+.footer {
+  padding-top: 50px;
+  @media screen and (min-width: variables.$bp-tablet) {
+    padding-top: 64px;
+  }
+
+  &__container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px 0 30px 0;
+    border-top: 1px solid var(--color-ten);
+    flex-direction: column;
+    gap: 20px;
+
+    @media screen and (min-width: variables.$bp-tablet) {
+      gap: 0;
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: space-between;
+      padding: 48px 62px 48px 30px;
+    }
+  }
+
+  &__title-address {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-three);
+    margin-bottom: 20px;
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      margin-bottom: 30px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+  }
+
+  &__address {
+    color: var(--color-four);
+    font-size: 14px;
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      font-size: 16px;
+    }
+  }
+
+  &__menu {
+    display: flex;
+    width: auto;
+    justify-content: space-between;
+    align-items: flex-start;
+    @media screen and (min-width: variables.$bp-mobile) {
+      width: 345px;
+    }
+  }
+
+  &__nav {
+    padding: 0 5px;
+  }
+
+  &__nav-title,
+  &__subscribe-title {
+    color: var(--color-four);
+    font-weight: 500;
+    font-size: 15px;
+    margin-bottom: 5px;
+    @media screen and (min-width: variables.$bp-mobile) {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      gap: 25px;
+    }
+  }
+
+  &__link {
+    color: var(--color-three);
+    font-size: 14px;
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      font-size: 16px;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        color: var(--color-four);
+      }
+    }
+  }
+
+  &__bottom {
+    width: 100%;
+    border-top: 1px solid var(--color-ten);
+    padding: 15px 0;
+
+    @media screen and (min-width: variables.$bp-tablet) {
+      padding-bottom: 38px;
+      padding-top: 35px;
+    }
+  }
+
+  &__terms {
+    color: var(--color-three);
+    font-size: 12px;
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      font-size: 16px;
+    }
+  }
+
+  &__subscribe-field {
+    display: flex;
+    gap: 5px;
+
+    .subscribe-input__email::placeholder {
+      font-size: 12px;
+    }
+
+    .btn-subscribe {
+      font-size: 12px;
+    }
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      .subscribe-input__email::placeholder {
+        font-size: 14px;
+      }
+
+      .btn-subscribe {
+        font-size: 16px;
+      }
+    }
+  }
+}

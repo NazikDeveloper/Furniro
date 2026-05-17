@@ -1,0 +1,38 @@
+@use "../utils/variables";
+.range-section {
+  padding: 0 0 30px 0;
+  @media screen and (min-width: variables.$bp-desktop) {
+    padding: 80px 0 35px 0;
+  }
+
+  &__title {
+    margin-bottom: 0;
+    @media screen and (min-width: variables.$bp-mobile) {
+      margin-bottom: 5px;
+    }
+    @media screen and (min-width: variables.$bp-tablet) {
+      margin-bottom: 10px;
+    }
+  }
+
+  &__subtitle {
+    font-size: 12px;
+    color: var(--color-six);
+    margin-bottom: 20px;
+    @media screen and (min-width: variables.$bp-mobile) {
+      font-size: 16px;
+      margin-bottom: 40px;
+    }
+
+    @media screen and (min-width: variables.$bp-tablet) {
+      font-size: 20px;
+      margin-bottom: 50px;
+    }
+  }
+  &__list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}

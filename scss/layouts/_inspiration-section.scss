@@ -1,0 +1,82 @@
+@use "../utils/variables";
+.inspiration-section {
+  padding-top: 30px;
+  background-color: var(--color-eight);
+  @media screen and (min-width: variables.$bp-tablet) {
+    padding-top: 60px;
+  }
+  &__container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 15px;
+    @media screen and (min-width: variables.$bp-desktop) {
+      justify-content: space-between;
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+  &__info {
+    width: auto;
+    text-align: center;
+    @media screen and (min-width: variables.$bp-desktop) {
+      max-width: 34%;
+      text-align: left;
+    }
+  }
+  &__title {
+    margin-bottom: 3px;
+    @media screen and (min-width: variables.$bp-mobile) {
+      margin-bottom: 5px;
+    }
+    @media screen and (min-width: variables.$bp-tablet) {
+      margin-bottom: 7px;
+    }
+  }
+  &__description {
+    color: var(--color-nine);
+    margin-bottom: 10px;
+    font-size: 12px;
+    @media screen and (min-width: variables.$bp-mobile) {
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+    @media screen and (min-width: variables.$bp-tablet) {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+  }
+  &__btn {
+    font-size: 14px;
+    padding: 10px 15px;
+    @media screen and (min-width: variables.$bp-mobile) {
+      font-size: 16px;
+      padding: 15px 30px;
+    }
+  }
+  &__image-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    @media screen and (min-width: variables.$bp-tablet) {
+      align-items: flex-start;
+      gap: 20px;
+    }
+  }
+  &__image {
+    display: block;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+      @media screen and (min-width: variables.$bp-tablet) {
+        border-radius: 0;
+      }
+    &--delete {
+      display: none;
+      @media screen and (min-width: variables.$bp-tablet) {
+        display: block;
+      }
+    }
+  }
+}

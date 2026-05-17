@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furniro</title>
+    <link rel="stylesheet" href="./css/main.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <div class="container">
+        <div class="header__container">
+          <nav class="header__nav">
+            <a class="header__logo" href="index.html"
+              ><img
+                class="header__logo-img"
+                srcset="./image/logos.avif 1x, ./image/logos@2x.avif 2x"
+                src="./image/logos.avif"
+                alt="Furniro"
+                title="Furniro"
+              />
+              <span class="header__logo-text">Furniro</span>
+            </a>
+            <button
+              class="header__burger"
+              data-toggle=".mobile-menu"
+              type="button"
+            >
+              <svg width="24" height="22">
+                <use href="./image/icons.svg#menu-burger"></use>
+              </svg>
+            </button>
+            <ul class="header__menu">
+              <li>
+                <a class="link" href="./index.html">Home</a>
+              </li>
+              <li>
+                <a class="link" href="#products-section">Shop</a>
+              </li>
+              <li>
+                <a class="link" href="#inspiration">About</a>
+              </li>
+              <li>
+                <a class="link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="header__icon-box">
+            <button
+              class="btn-user btn-user--delete"
+              data-toggle=".backdrop"
+              type="button"
+            >
+              <svg width="28" height="28">
+                <use href="./image/icons.svg#icon-user"></use>
+              </svg>
+            </button>
+
+            <button
+              class="header__icon"
+              type="button"
+              data-toggle=".search-sidebar"
+            >
+              <svg width="28" height="28">
+                <use href="./image/icons.svg#icon-search"></use>
+              </svg>
+            </button>
+            <button class="header__icon" type="button">
+              <svg width="28" height="28">
+                <use href="./image/icons.svg#icon-heart"></use>
+              </svg>
+            </button>
+            <button class="header__icon" type="button">
+              <svg width="28" height="28">
+                <use href="./image/icons.svg#icon-cart"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="mobile-menu">
+            <button
+              class="mobile-menu__btn-close"
+              data-toggle=".mobile-menu"
+              type="button"
+            >
+              <svg class="mobile-menu__mobile-icon" width="15" height="15">
+                <use href="./image/icons.svg#icon-close"></use>
+              </svg>
+            </button>
+            <nav class="mobile-menu__nav">
+              <a class="mobile-menu__logo-box" href="index.html"
+                ><img
+                  class="mobile-menu__logo-img"
+                  srcset="./image/logos.avif 1x, ./image/logos@2x.avif 2x"
+                  src="./image/logos.avif"
+                  alt="Furniro"
+                  title="Furniro"
+                />
+                <span class="mobile-menu__logo-text">Furniro</span>
+              </a>
+
+              <button
+                class="mobile-menu__btn-user"
+                data-toggle=".backdrop"
+                type="button"
+              >
+                <svg class="mobile-menu__icon-user" width="28" height="28">
+                  <use href="./image/icons.svg#icon-user"></use>
+                </svg>
+                <span class="mobile-menu__icon-user-text">account</span>
+              </button>
+              <ul class="mobile-menu__menu">
+                <li>
+                  <a class="mobile-menu__link" href="#top">Home</a>
+                </li>
+                <li>
+                  <a
+                    class="mobile-menu__link"
+                    href="./index.html#products-section"
+                    >Shop</a
+                  >
+                </li>
+                <li>
+                  <a class="mobile-menu__link" href="./index.html#inspiration"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a class="mobile-menu__link" href="./index.html#contact"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <div class="search-sidebar is-hidden">
+        <form name="search-sidebar" autocomplete="off">
+          <div class="search-sidebar__form-field">
+            <button class="btn-search search-sidebar__btn-search" type="submit">
+              <svg width="22" height="22">
+                <use href="./image/icons.svg#icon-search"></use>
+              </svg>
+            </button>
+            <label
+              class="search-sidebar__label visually-hidden"
+              for="search-product"
+              >Search product</label
+            >
+            <input
+              class="search-sidebar__input"
+              id="search-product"
+              placeholder="Search product"
+              type="search"
+            />
+            <button
+              class="btn-close search-sidebar__btn-close"
+              data-toggle=".search-sidebar"
+              type="button"
+            >
+              <svg width="18" height="18">
+                <use href="./image/icons.svg#icon-close"></use>
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section" id="hero-section">
+        <div class="container hero-section__container">
+          <div class="hero-section__info-box">
+            <p class="hero-section__overline">New Arrival</p>
+            <h1 class="hero-section__title">
+              Discover Our <br />
+              New Collection
+            </h1>
+            <p class="hero-section__description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+              tellus, luctus nec ullamcorper mattis.
+            </p>
+            <a class="btn-buy-now" href="#">BUY Now</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section mobile-section">
+        <div class="container mobile-section__container">
+          <h2 class="visually-hidden">Discover Our New Collection</h2>
+          <div class="mobile-section__mobile-box swiper mobileSwiper">
+            <div class="swiper-button-prev mobile-section__btn-prev"></div>
+            <ul class="mobile-section__list swiper-wrapper">
+              <li class="mobile-section__item swiper-slide">
+                <img
+                  class="mobile-section__img"
+                  srcset="
+                    ./image/slide-one.avif    1x,
+                    ./image/slide-one@2x.avif 2x
+                  "
+                  src="./image/slide-one.avif"
+                  alt="meble"
+                />
+              </li>
+              <li class="mobile-section__item swiper-slide">
+                <img
+                  class="mobile-section__img"
+                  srcset="
+                    ./image/slide-two.avif    1x,
+                    ./image/slide-two@2x.avif 2x
+                  "
+                  src="./image/slide-two.avif"
+                  alt="meble"
+                />
+              </li>
+              <li class="mobile-section__item swiper-slide">
+                <img
+                  class="mobile-section__img"
+                  srcset="
+                    ./image/slide-three.avif    1x,
+                    ./image/slide-three@2x.avif 2x
+                  "
+                  src="./image/slide-three.avif"
+                  alt="meble"
+                />
+              </li>
+              <li class="mobile-section__item swiper-slide">
+                <img
+                  class="mobile-section__img"
+                  srcset="
+                    ./image/slide-four.avif    1x,
+                    ./image/slide-four@2x.avif 2x
+                  "
+                  src="./image/slide-four.avif"
+                  alt="meble"
+                />
+              </li>
+              <li class="mobile-section__item swiper-slide">
+                <img
+                  class="mobile-section__img"
+                  srcset="
+                    ./image/slide-one.avif    1x,
+                    ./image/slide-one@2x.avif 2x
+                  "
+                  src="./image/slide-one.avif"
+                  alt="meble"
+                />
+              </li>
+              <li class="mobile-section__item swiper-slide">
+                <img
+                  class="mobile-section__img"
+                  srcset="
+                    ./image/slide-two.avif    1x,
+                    ./image/slide-two@2x.avif 2x
+                  "
+                  src="./image/slide-two.avif"
+                  alt="meble"
+                />
+              </li>
+              <li class="mobile-section__item swiper-slide">
+                <img
+                  class="mobile-section__img"
+                  srcset="
+                    ./image/slide-three.avif    1x,
+                    ./image/slide-three@2x.avif 2x
+                  "
+                  src="./image/slide-three.avif"
+                  alt="meble"
+                />
+              </li>
+              <li class="mobile-section__item swiper-slide">
+                <img
+                  class="mobile-section__img"
+                  srcset="
+                    ./image/slide-four.avif    1x,
+                    ./image/slide-four@2x.avif 2x
+                  "
+                  src="./image/slide-four.avif"
+                  alt="meble"
+                />
+              </li>
+            </ul>
+            <div class="swiper-pagination mobile-section__pagination"></div>
+            <div class="swiper-button-next mobile-section__btn-next"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section range-section" id="range-section">
+        <div class="container">
+          <h2
+            class="range-section__title section__title section__title--centered"
+          >
+            Browse The Range
+          </h2>
+          <p class="range-section__subtitle center">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+          <div class="range-section__list">
+            <a class="range-card" href="#">
+              <img
+                class="range-card__image"
+                width="381"
+                height="480"
+                srcset="./image/dining.avif 1x, ./image/dining@2x.avif 2x"
+                src="./image/dining.avif"
+                alt="Dining"
+              />
+              <p class="range-card__title center">Dining</p>
+            </a>
+            <a href="#" class="range-card">
+              <img
+                class="range-card__image"
+                width="381"
+                height="480"
+                srcset="./image/living.avif 1x, ./image/living@2x.avif 2x"
+                src="./image/living.avif"
+                alt="living"
+              />
+              <p class="range-card__title center">Living</p>
+            </a>
+            <a href="#" class="range-card">
+              <img
+                class="range-card__image"
+                width="381"
+                height="480"
+                srcset="./image/bedroom.avif 1x, ./image/bedroom@2x.avif 2x"
+                src="./image/bedroom.avif"
+                alt="bedroom"
+              />
+              <p class="range-card__title center">Bedroom</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section product-section" id="products-section">
+        <div class="container">
+          <h2
+            class="product-section__title section__title section__title--centered"
+          >
+            Our Products
+          </h2>
+          <div class="swiper productSwiper product-section__container">
+            <ul class="product-section__list swiper-wrapper">
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="
+                        ./image/syltherine.avif    1x,
+                        ./image/syltherine@2x.avif 2x
+                      "
+                      src="./image/syltherine.avif"
+                      alt="Stylish cafe chair"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Syltherine</h3>
+                      <p class="product-card__subtitle">Stylish cafe chair</p>
+                      <div class="product-card__price-box">
+                        <ins class="product-card__price">Rp 2.500.000</ins>
+                        <del class="product-card__price-discount"
+                          >Rp 3.500.000</del
+                        >
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="
+                        ./image/leviosa.avif    1x,
+                        ./image/leviosa@2x.avif 2x
+                      "
+                      src="./image/leviosa.avif"
+                      alt="Stylish cafe chair"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Leviosa</h3>
+                      <p class="product-card__subtitle">Stylish cafe chair</p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 2.500.000</p>
+                        <span class="product-card__empty"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/lolito.avif 1x, ./image/lolito@2x.avif 2x"
+                      src="./image/lolito.avif"
+                      alt="Luxury big sofa"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Lolito</h3>
+                      <p class="product-card__subtitle">Luxury big sofa</p>
+                      <div class="product-card__price-box">
+                        <ins class="product-card__price">Rp 7.000.000</ins>
+                        <del class="product-card__price-discount"
+                          >Rp 14.000.000</del
+                        >
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="
+                        ./image/respira.avif    1x,
+                        ./image/respira@2x.avif 2x
+                      "
+                      src="./image/respira.avif"
+                      alt="Outdoor bar table and stool"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Respira</h3>
+                      <p
+                        class="product-card__subtitle product-card__subtitle--chanhe-size"
+                      >
+                        Outdoor bar table and stool
+                      </p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 500.000</p>
+                        <span class="product-card__empty"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="
+                        ./image/syltherine.avif    1x,
+                        ./image/syltherine@2x.avif 2x
+                      "
+                      src="./image/syltherine.avif"
+                      alt="Stylish cafe chair"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Syltherine</h3>
+                      <p class="product-card__subtitle">Stylish cafe chair</p>
+                      <div class="product-card__price-box">
+                        <ins class="product-card__price">Rp 2.500.000</ins>
+                        <del class="product-card__price-discount"
+                          >Rp 3.500.000</del
+                        >
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="
+                        ./image/leviosa.avif    1x,
+                        ./image/leviosa@2x.avif 2x
+                      "
+                      src="./image/leviosa.avif"
+                      alt="Stylish cafe chair"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Leviosa</h3>
+                      <p class="product-card__subtitle">Stylish cafe chair</p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 2.500.000</p>
+                        <span class="product-card__empty"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/lolito.avif 1x, ./image/lolito@2x.avif 2x"
+                      src="./image/lolito.avif"
+                      alt="Luxury big sofa"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Lolito</h3>
+                      <p class="product-card__subtitle">Luxury big sofa</p>
+                      <div class="product-card__price-box">
+                        <ins class="product-card__price">Rp 7.000.000</ins>
+                        <del class="product-card__price-discount"
+                          >Rp 14.000.000</del
+                        >
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="
+                        ./image/respira.avif    1x,
+                        ./image/respira@2x.avif 2x
+                      "
+                      src="./image/respira.avif"
+                      alt="Outdoor bar table and stool"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Respira</h3>
+                      <p
+                        class="product-card__subtitle product-card__subtitle--chanhe-size"
+                      >
+                        Outdoor bar table and stool
+                      </p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 500.000</p>
+                        <span class="product-card__empty"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+            </ul>
+            <div class="swiper-scrollbar"></div>
+          </div>
+
+          <div class="swiper productSwiper product-section__container">
+            <ul class="product-section__list swiper-wrapper">
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/grifo.avif 1x, ./image/grifo@2x.avif 2x"
+                      src="./image/grifo.avif"
+                      alt="Night lamp"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Grifo</h3>
+                      <p class="product-card__subtitle">Night lamp</p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 1.500.000</p>
+                        <span class="product-card__empt"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/muggo.avif 1x, ./image/muggo@2x.avif 2x"
+                      src="./image/muggo.avif"
+                      alt="Small mug"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Muggo</h3>
+                      <p class="product-card__subtitle">Small mug</p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 150.000</p>
+                        <span class="product-card__empt"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/pingky.avif 1x, ./image/pingky@2x.avif 2x"
+                      src="./image/pingky.avif"
+                      alt="Cute bed set"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Pingky</h3>
+                      <p class="product-card__subtitle">Cute bed set</p>
+                      <div class="product-card__price-box">
+                        <ins class="product-card__price">Rp 7.000.000</ins>
+                        <del class="product-card__price-discount"
+                          >Rp 14.000.000</del
+                        >
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/potty.avif 1x, ./image/potty@2x.avif 2x"
+                      src="./image/potty.avif"
+                      alt="Minimalist flower pot"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Potty</h3>
+                      <p class="product-card__subtitle">
+                        Minimalist flower pot
+                      </p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 500.000</p>
+                        <span class="product-card__empt"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/grifo.avif 1x, ./image/grifo@2x.avif 2x"
+                      src="./image/grifo.avif"
+                      alt="Night lamp"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Grifo</h3>
+                      <p class="product-card__subtitle">Night lamp</p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 1.500.000</p>
+                        <span class="product-card__empt"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/muggo.avif 1x, ./image/muggo@2x.avif 2x"
+                      src="./image/muggo.avif"
+                      alt="Small mug"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Muggo</h3>
+                      <p class="product-card__subtitle">Small mug</p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 150.000</p>
+                        <span class="product-card__empt"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/pingky.avif 1x, ./image/pingky@2x.avif 2x"
+                      src="./image/pingky.avif"
+                      alt="Cute bed set"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Pingky</h3>
+                      <p class="product-card__subtitle">Cute bed set</p>
+                      <div class="product-card__price-box">
+                        <ins class="product-card__price">Rp 7.000.000</ins>
+                        <del class="product-card__price-discount"
+                          >Rp 14.000.000</del
+                        >
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="product-section__item swiper-slide">
+                <a class="product-section__link" href="#">
+                  <article class="product-card">
+                    <img
+                      class="product-card__img"
+                      width="284"
+                      height="300"
+                      srcset="./image/potty.avif 1x, ./image/potty@2x.avif 2x"
+                      src="./image/potty.avif"
+                      alt="Minimalist flower pot"
+                    />
+                    <div class="product-card__price-container">
+                      <h3 class="product-card__title">Potty</h3>
+                      <p class="product-card__subtitle">
+                        Minimalist flower pot
+                      </p>
+                      <div class="product-card__price-box">
+                        <p class="product-card__price">Rp 500.000</p>
+                        <span class="product-card__empt"></span>
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+            </ul>
+            <div class="swiper-scrollbar"></div>
+          </div>
+          <a class="btn-show-more product-section__btn" href="#">Show More</a>
+        </div>
+      </section>
+
+      <section class="section inspiration-section" id="inspiration">
+        <div class="container">
+          <div class="inspiration-section__container">
+            <div class="inspiration-section__info">
+              <h2 class="inspiration-section__title section__title">
+                50+ Beautiful rooms inspiration
+              </h2>
+              <p class="inspiration-section__description">
+                Our designer already made a lot of beautiful <br />
+                prototipe of rooms that inspire you
+              </p>
+
+              <a class="btn-explore-more inspiration-section__btn" href="#"
+                >Explore More</a
+              >
+            </div>
+            <div class="inspiration-section__image-container">
+              <img
+                class="inspiration-section__image inspiration-section__image--delete"
+                width="404"
+                height="582"
+                srcset="
+                  ./image/bedroom-design.avif    1x,
+                  ./image/bedroom-design@2x.avif 2x
+                "
+                src="./image/bedroom-design.avif"
+                alt="bedroom design"
+              />
+              <img
+                class="inspiration-section__image"
+                width="372"
+                height="486"
+                srcset="
+                  ./image/living-room-design.avif    1x,
+                  ./image/living-room-design@2x.avif 2x
+                "
+                src="./image/living-room-design.avif"
+                alt="living room design"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section furniture-section" id="furniture">
+        <div class="container">
+          <p class="furniture-section__title-overline center">
+            Share your setup with
+          </p>
+          <h2
+            class="furniture-section__title section__title section__title--centered"
+          >
+            #FuniroFurniture
+          </h2>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer__container">
+          <div class="footer__info">
+            <h3 class="footer__title-address">Funiro</h3>
+            <address class="footer__address">
+              400 University Drive Suite 200<br />
+              Coral <br />
+              Gables, FL 33134 USA
+            </address>
+          </div>
+
+          <div class="footer__menu">
+            <nav class="footer__nav">
+              <h4 class="footer__nav-title">Links</h4>
+              <ul class="footer__list">
+                <li class="footer__items">
+                  <a class="footer__link" href="#">Home</a>
+                </li>
+                <li class="footer__items">
+                  <a class="footer__link" href="#">Shop</a>
+                </li>
+                <li class="footer__items">
+                  <a class="footer__link" href="#">About</a>
+                </li>
+                <li class="footer__items">
+                  <a class="footer__link" href="#">Contact</a>
+                </li>
+              </ul>
+            </nav>
+            <nav class="footer__nav">
+              <h4 class="footer__nav-title">Help</h4>
+              <ul class="footer__list">
+                <li class="footer__items">
+                  <a class="footer__link" href="#">Payment Options</a>
+                </li>
+                <li class="footer__items">
+                  <a class="footer__link" href="#">Returns</a>
+                </li>
+                <li class="footer__items">
+                  <a class="footer__link" href="#">Privacy Policies</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+
+          <div class="footer__subscribe-container">
+            <h4 class="footer__subscribe-title">Newsletter</h4>
+            <form name="subscribe-form" autocomplete="off">
+              <div class="footer__subscribe-field subscribe-input">
+                <label
+                  for="user-email"
+                  class="subscribe-input__label visually-hidden"
+                  >Enter your email</label
+                >
+                <input
+                  class="subscribe-input__email"
+                  type="email"
+                  id="user-email"
+                  placeholder="Enter Your Email Here"
+                  name="user-email"
+                  minlength="3"
+                  maxlength="254"
+                  required
+                />
+                <button class="btn-subscribe" type="submit">SUBSCRIBE</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__terms">2023 furino. All rights reverved</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="backdrop is-hidden" role="dialog" aria-modal="true">
+      <div class="modal-user">
+        <button
+          class="modal-user__btn-close"
+          data-toggle=".backdrop"
+          type="button"
+        >
+          <svg width="15" height="15">
+            <use href="./image/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+        <h2 class="modal-user__title">Personal account</h2>
+        <form name="modal-user-form" autocomplete="off">
+          <div class="modal-user__form-field">
+            <label class="modal-user__label" for="user-name">E-mail:</label>
+            <input
+              type="email"
+              class="modal-user__email"
+              id="user-name"
+              placeholder="Email"
+              required
+            />
+          </div>
+          <div class="modal-user__form-field">
+            <label class="modal-user__label" for="user-password">Password:</label>
+            <input
+              type="password"
+              class="modal-user__password"
+              id="user-password"
+              placeholder="password"
+              required
+            />
+          </div>
+
+          <button class="btn-enter" type="submit">Enter</button>
+        </form>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
+      defer
+    ></script>
+    <script src="./js/mobile-section-slider.js" defer></script>
+    <script src="./js/mobile-menu.js" defer></script>
+    <script src="./js/our-production.js" defer></script>
+  </body>
+</html>

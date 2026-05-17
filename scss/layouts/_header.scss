@@ -1,0 +1,134 @@
+@use "../utils/variables";
+.header {
+  padding: 15px 0;
+  width: 100%;
+
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+    text-decoration: none;
+    margin: 0;
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      margin-right: 10px;
+    }
+
+    @media screen and (min-width: variables.$bp-desktop) {
+      margin: 0;
+    }
+  }
+
+  &__logo-img {
+    width: 32px;
+    height: 24px;
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      width: 54px;
+      height: 32px;
+    }
+  }
+
+  &__logo-text {
+    display: block;
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--color-two);
+    transform: translateY(3px);
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      font-size: 32px;
+      font-weight: 700;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    flex: 1;
+  }
+
+  &__menu {
+    display: none;
+
+    @media screen and (min-width: variables.$bp-desktop) {
+      display: flex;
+      gap: 75px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  &__icon-box {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      gap: 30px;
+    }
+  }
+
+  &__icon {
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-three);
+    transition:
+      background-color 0.3s ease,
+      transform 150ms ease;
+
+    @media screen and (min-width: variables.$bp-tablet) {
+      width: 35px;
+      height: 35px;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        background-color: var(--color-one);
+      }
+    }
+
+    &:active {
+      transform: scale(0.97);
+    }
+  }
+
+  &__burger {
+    display: block;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: var(--color-one);
+    margin: 0 auto;
+    transition:
+      transform 150ms ease,
+      color 150ms ease;
+    transform: translateY(5px);
+
+    &:active {
+      transform: scale(0.97);
+    }
+
+    @media screen and (min-width: variables.$bp-mobile) {
+      margin-left: 0;
+    }
+
+    @media screen and (min-width: variables.$bp-desktop) {
+      display: none;
+    }
+  }
+}

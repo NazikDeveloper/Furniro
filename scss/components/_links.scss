@@ -1,0 +1,14 @@
+@use "../utils/variables";
+.link {
+  font-size: 18px;
+  color: var(--color-three);
+  line-height: 1.5;
+  font-weight: 500;
+  transition: color 0.2s ease;
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      color: var(--color-four);
+    }
+  }
+}

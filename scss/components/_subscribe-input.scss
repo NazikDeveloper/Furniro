@@ -1,0 +1,22 @@
+.subscribe-input {
+  &__email {
+    padding-bottom: 4px;
+    border: none;
+    border-bottom: 1px solid var(--color-three);
+
+    &:focus {
+      outline: none;
+    }
+
+    &::placeholder {
+      font-size: 14px;
+      color: var(--color-fifteen);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    &:focus::placeholder {
+      color: var(--color-three);
+    }
+  }
+}
